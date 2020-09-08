@@ -1,3 +1,8 @@
+## Email
+
+*  `git config --global user.email "you@example.com"`
+*  `git config --global user.name "Your Name"`
+
 ## Clone
 
 * "https://github.com/woosuk-computer-engineering/curriculum.git" 를 로컬 저장소에 클론 받습니다.
