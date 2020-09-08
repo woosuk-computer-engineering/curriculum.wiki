@@ -39,13 +39,13 @@ image
 
   - 브랜치 규칙 : {본인이름or닉네임}/{feature/modify/fix/refactor}#{이슈번호}
 
-      `예시:) 기능추가 이슈 : yunhes45/feature#1
+              예시:) 기능추가 이슈 : yunhes45/feature#1
 
               기능수정 이슈 : yunhes45/modify#2
 
               버그수정 이슈 : yunhes45/fix#3
 
-              리팩토링 이슈 : yunhes45/refactor#4` 
+              리팩토링 이슈 : yunhes45/refactor#4 
 
   - git branch yunhes45/feature#1
 * 브랜치 이동
