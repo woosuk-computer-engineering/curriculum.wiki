@@ -26,18 +26,16 @@
    `npm run s`
 
     http://localhost:1614 에 접속
----
+
 ## Add Issue
 * 이슈 페이지로 이동합니다.
 * New issue 버튼을 클릭합니다.
-* 작성 예시
-image
-
 * Assignees 등록 본인 아이디를 선택합니다.
-image
-
 * Label 등록 이슈 상황에 맞는 라벨을 등록합니다.
-image
+
+* 예시
+
+ <img src="https://user-images.githubusercontent.com/67222557/92565217-42af2b80-f2b5-11ea-8506-18fcc11ece26.PNG" width="800" height="350">
 
 ## Branch
 * 브랜치 만들기
@@ -52,7 +50,7 @@ image
 
               리팩토링 이슈 : yunhes45/refactor#4 
 
-  - git branch yunhes45/feature#1
+  - ex) git branch yunhes45/feature#1
 * 브랜치 이동
 
   - git checkout yunhes45/feature#1
