@@ -88,7 +88,9 @@
      - Reviewers : 풀리퀘스트를 검토할 사람(본인 제외 두명 선택)
      - Assignees : 할당자(본인 선택)
      - Labels : 관련된 라벨 선택
-     - 예시 image Create Pull request 클릭
+
+ <img src="https://user-images.githubusercontent.com/67222557/92579242-eacdf000-f2c7-11ea-99f8-02aca39b3dc5.PNG" width="800" height="350">
+
 
 * Review & Comment
 
